@@ -1,7 +1,22 @@
 # **Resumen**
+A lo largo de esta primera práctica integradora, lo que se realizó fue precisamente integrar los conocimientos adquiridos en las prácticas 1 y 2, para poder implementar un temporizador de 3 minutos, el cual permitiría visualizar los segundos y minutos con 3 _displays_. Este circuito contaría con 3 _push buttons_, los cuales nos servirían para iniciar el temporizador, pausar la cuenta y reiniciar la cuenta.
 
+De acuerdo con nuestra implementación, al momento de conectar el circuito a la corriente, comenzaría la cuenta de 3:00 a 2:59, y así disminuyendo los segundos hasta llegar a 0. Para cambiar el estado de las decenas de segundo dependía de cuando terminara el ciclo de las unidades de segundo, y lo mismo para los minutos que dependían a su vez de las decenas de segundo.
+
+Para trabajar con los tiempos correctos, reutilizamos fragmentos de código de la práctica 2, ya que anteriormente sabíamos qué tipo de instrucciones (y qué cantidad de veces) se tenían que realizar para obtener ciclos de 1 segundo.
+
+Finalmente se pudo comprobar el funcionamiento del circuito de forma simulada en _Proteus_, comprobando que los tiempos de cambio entre segundos era correcto, así como las instrucciones para los _push buttons_. Así después pudimos pasarlo de forma física a un _protoboard_ y realizar mediciones que confirmaban completamente el correcto funcionamiento del programa implementado.
 
 # **Conceptos básicos**
+### _Temporizador digital_
+Dispositivo, con frecuencia programable, que permite como otros dispositivos electrónicos/digitales una magnitud física, en este caso algo tan esencial como el tiempo.
+
+### _Señal de reloj_
+Señal binaria que sirve para coordinar las acciones de un circuito, para el caso del microcontrolador PIC18f4550 contamos con ciclos de 4MHz.
+
+### _Instrucción NOP_
+Instrucción de _ensamblador_ que realiza un simple ciclo sin operar.
+
 
 
 # **Materiales**
