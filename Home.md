@@ -3,11 +3,6 @@
 
 # **Conceptos básicos**
 
-### _Señal de reloj_
-Señal binaria que sirve para coordinar las acciones de un circuito, para el caso del microcontrolador PIC18f4550 contamos con ciclos de 4MHz.
-
-### _Instrucción NOP_
-Instrucción de _ensamblador_ que realiza un simple ciclo sin operar.
 
 # **Materiales**
  1) Protoboard: tablero con orificios conectados eléctricamente entre sí en el interior, sirve para el armado de circuitos debido a que se pueden conectar componentes eléctricos y cables.
@@ -32,3 +27,14 @@ Instrucción de _ensamblador_ que realiza un simple ciclo sin operar.
 2. Presenta el diagrama de flujo del programa desarrollado
 
 # **Conclusiones**
+
+Notamos que para este programa iban a ser necesarias varias variables, el mejor ejemplo de esto son los display, cuyas cuentas iban a ser únicas y por ende debía crearse una variable para cada una, o bien para cada display. Eventualmente a estas variables se les restó un número a forma de switch para decidir el caso a aplicar y mostrar ese número.
+
+También fueron necesarias varias subrutinas, pues la complejidad del programa aumentó a comparación de las prácticas anteriores. Si bien pudimos reutilizar parte del código y lógica que habíamos diseñado anteriormente, fue necesario integrarlo todo junto con las adiciones necesarias en ambas partes (tanto lógica como código). Esto último siendo por supuesto lo más retador del proyecto.
+
+La mayor parte del trabajo fue hecho de manera remota: el código y la simulación en Proteus. La parte física fue hecha en su mayoría en el laboratorio, principalmente fue de gran utilidad el poder medir los periodos de las señal en los cambios presentados por el display, de esta forma logramos ser obtener tiempos más precisos.
+
+De los tres párrafos anteriores concluímos tres aspectos principales:
+   1) La reutilización de código es de gran ayuda, además de ahorrar una gran cantidad de tiempo
+   2) Con bases lógicas de otros proyectos podemos generar programas más complejos
+   3) Es importante dividir el trabajo tanto remoto como físcio (de laboratorio) inteligentemente, de forma que se pueda sacar el mayor provecho de        los aparatos que se encuentran en el laboratorio
