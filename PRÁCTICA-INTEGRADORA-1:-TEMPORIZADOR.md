@@ -279,6 +279,8 @@ Lo comprobamos al correr un temporizador de celular al mismo tiempo que el circu
 
 2) Presenta el diagrama de flujo del programa desarrollado
 
+![](https://github.com/dafsgit/Microcontrollers-PI1/blob/main/images/df.png)
+
 # **Conclusiones**
 
 Notamos que para este programa iban a ser necesarias varias variables, el mejor ejemplo de esto son los display, cuyas cuentas iban a ser únicas y por ende debía crearse una variable para cada una, o bien para cada display. Eventualmente a estas variables se les restó un número a forma de switch para decidir el caso a aplicar y mostrar ese número.
